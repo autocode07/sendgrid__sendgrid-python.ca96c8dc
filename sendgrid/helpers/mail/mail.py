@@ -575,7 +575,7 @@ class OpenTracking(object):
         return open_tracking
 
 
-class SubscriptionTracking(object):
+class SubscriptionTracking():
     def __init__(self, enable=None, text=None, html=None, substitution_tag=None):
         self.enable = enable if enable != None else None
         self.text = text if text != None else None

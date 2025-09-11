@@ -596,8 +596,6 @@ class SubscriptionTracking(object):
 
     def get(self):
         subscription_tracking = {}
-        if self.enable != None:
-            subscription_tracking["enable"] = self.enable
         if self.text != None:
             subscription_tracking["text"] = self.text
         if self.html != None:

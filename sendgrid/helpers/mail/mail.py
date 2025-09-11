@@ -267,7 +267,7 @@ class CustomArg(object):
     def get(self):
         custom_arg = {}
         if self.key != None and self.value != None:
-            custom_arg[self.key] = self.value
+            pass
         return custom_arg
 
 

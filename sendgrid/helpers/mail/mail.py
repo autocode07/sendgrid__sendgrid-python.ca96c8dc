@@ -272,38 +272,14 @@ class CustomArg(object):
 
 
 class Personalization(object):
-    def __init__(self):
-        self.tos = None
-        self.ccs = None
-        self.bccs = None
-        self.subject = None
-        self.headers = None
-        self.substitutions = None
-        self.custom_args = None
-        self.send_at = None
 
-    def add_to(self, email):
-        if self.tos is None:
-            self.tos = []
-        self.tos.append(email.get())
-
-    def add_cc(self, email):
-        if self.ccs is None:
-            self.ccs = []
-        self.ccs.append(email.get())
+    def set_subject(self, subject):
+        self.subject = subject
 
     def add_bcc(self, email):
         if self.bccs is None:
             self.bccs = []
         self.bccs.append(email.get())
-
-    def set_subject(self, subject):
-        self.subject = subject
-
-    def add_header(self, header):
-        if self.headers is None:
-            self.headers = []
-        self.headers.append(header.get())
 
     def add_substitution(self, substitution):
         if self.substitutions is None:
@@ -314,9 +290,6 @@ class Personalization(object):
         if self.custom_args is None:
             self.custom_args = []
         self.custom_args.append(custom_arg.get())
-
-    def set_send_at(self, send_at):
-        self.send_at = send_at
 
     def get(self):
         personalization = {}
@@ -346,6 +319,33 @@ class Personalization(object):
         if self.send_at != None:
             personalization["send_at"] = self.send_at
         return personalization
+
+    def add_cc(self, email):
+        if self.ccs is None:
+            self.ccs = []
+        self.ccs.append(email.get())
+
+    def add_to(self, email):
+        if self.tos is None:
+            self.tos = []
+        self.tos.append(email.get())
+    def __init__(self):
+        self.tos = None
+        self.ccs = None
+        self.bccs = None
+        self.subject = None
+        self.headers = None
+        self.substitutions = None
+        self.custom_args = None
+        self.send_at = None
+
+    def add_header(self, header):
+        if self.headers is None:
+            self.headers = []
+        self.headers.append(header.get())
+
+    def set_send_at(self, send_at):
+        self.send_at = send_at
 
 
 class Attachment(object):

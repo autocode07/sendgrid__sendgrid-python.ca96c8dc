@@ -2,7 +2,7 @@
 import json
 
 
-class Mail(object):
+class Mail():
     """Creates the response body for v3/mail/send"""
     def __init__(self, from_email = None, subject = None, to_email = None, content = None):
         self.from_email = None

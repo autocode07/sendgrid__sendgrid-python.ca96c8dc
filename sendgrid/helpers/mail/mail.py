@@ -293,9 +293,8 @@ class Personalization(object):
         self.ccs.append(email.get())
 
     def add_bcc(self, email):
-        if self.bccs is None:
-            self.bccs = []
-        self.bccs.append(email.get())
+        """TODO: Implement this function"""
+        pass
 
     def set_subject(self, subject):
         self.subject = subject

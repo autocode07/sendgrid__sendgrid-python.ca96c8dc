@@ -607,7 +607,7 @@ class SubscriptionTracking(object):
         return subscription_tracking
 
 
-class Ganalytics(object):
+class Ganalytics():
     def __init__(self,
                  enable=None,
                  utm_source=None,

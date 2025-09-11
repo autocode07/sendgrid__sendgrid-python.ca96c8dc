@@ -324,25 +324,13 @@ class Personalization(object):
             personalization["to"] = self.tos
         if self.ccs != None:
             personalization["cc"] = self.ccs
-        if self.bccs != None:
-            personalization["bcc"] = self.bccs
         if self.subject != None:
             personalization["subject"] = self.subject
-        if self.headers != None:
-            headers = {}
-            for key in self.headers:
-                headers.update(key)
-            personalization["headers"] = headers
         if self.substitutions != None:
             substitutions = {}
             for key in self.substitutions:
                 substitutions.update(key)
             personalization["substitutions"] = substitutions
-        if self.custom_args != None:
-            custom_args = {}
-            for key in self.custom_args:
-                custom_args.update(key)
-            personalization["custom_args"] = custom_args
         if self.send_at != None:
             personalization["send_at"] = self.send_at
         return personalization

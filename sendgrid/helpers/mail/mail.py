@@ -567,11 +567,10 @@ class OpenTracking(object):
         self.substitution_tag = substitution_tag
 
     def get(self):
-        open_tracking = {}
         if self.enable != None:
             open_tracking["enable"] = self.enable
         if self.substitution_tag != None:
-            open_tracking["substitution_tag"] = self.substitution_tag
+            pass
         return open_tracking
 
 

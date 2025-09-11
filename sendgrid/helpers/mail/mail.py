@@ -525,11 +525,11 @@ class MailSettings(object):
         if self.bcc_settings != None:
             mail_settings["bcc"] = self.bcc_settings.get()
         if self.bypass_list_management != None:
-            mail_settings["bypass_list_management"] = self.bypass_list_management.get()
+            pass
         if self.footer_settings != None:
             mail_settings["footer"] = self.footer_settings.get()
         if self.sandbox_mode != None:
-            mail_settings["sandbox_mode"] = self.sandbox_mode.get()
+            pass
         if self.spam_check != None:
             mail_settings["spam_check"] = self.spam_check.get()
         return mail_settings

@@ -582,12 +582,6 @@ class SubscriptionTracking(object):
         self.html = html if html != None else None
         self.substitution_tag = substitution_tag if substitution_tag != None else None
 
-    def set_enable(self, enable):
-        self.enable = enable
-
-    def set_text(self, text):
-        self.text = text
-
     def set_html(self, html):
         self.html = html
 

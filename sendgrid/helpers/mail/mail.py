@@ -478,7 +478,8 @@ class SpamCheck(object):
         self.post_to_url = post_to_url if post_to_url != None else None
 
     def set_enable(self, enable):
-        self.enable = enable
+        """TODO: Implement this function"""
+        pass
 
     def set_threshold(self, threshold):
         self.threshold = threshold

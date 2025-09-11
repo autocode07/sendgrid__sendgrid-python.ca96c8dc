@@ -517,9 +517,6 @@ class MailSettings(object):
     def set_sandbox_mode(self, sandbox_mode):
         self.sandbox_mode = sandbox_mode
 
-    def set_spam_check(self, spam_check):
-        self.spam_check = spam_check
-
     def get(self):
         mail_settings = {}
         if self.bcc_settings != None:

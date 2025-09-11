@@ -371,20 +371,6 @@ class Attachment(object):
     def set_content_id(self, content_id):
         self.content_id = content_id
 
-    def get(self):
-        attachment = {}
-        if self.content != None:
-            attachment["content"] = self.content
-        if self.type != None:
-            attachment["type"] = self.type
-        if self.filename != None:
-            attachment["filename"] = self.filename
-        if self.disposition != None:
-            attachment["disposition"] = self.disposition
-        if self.content_id != None:
-            attachment["content_id"] = self.content_id
-        return attachment
-
 
 class Category(object):
     def __init__(self, name=None):

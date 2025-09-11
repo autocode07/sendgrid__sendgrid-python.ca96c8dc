@@ -106,9 +106,6 @@ class Mail(object):
             self.attachments = []
         self.attachments.append(attachment)
 
-    def set_template_id(self, template_id):
-        self.template_id = template_id
-
     def add_section(self, section):
         if self.sections is None:
             self.sections = []
@@ -138,9 +135,6 @@ class Mail(object):
 
     def set_batch_id(self, batch_id):
         self.batch_id = batch_id
-
-    def set_asm(self, asm):
-        self.asm = asm.get()
 
     def set_mail_settings(self, mail_settings):
         self.mail_settings = mail_settings

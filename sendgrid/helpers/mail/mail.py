@@ -471,7 +471,7 @@ class SandBoxMode(object):
         return sandbox_mode
 
 
-class SpamCheck(object):
+class SpamCheck():
     def __init__(self, enable=None, threshold=None, post_to_url=None):
         self.enable = enable if enable != None else None
         self.threshold = threshold if threshold != None else None

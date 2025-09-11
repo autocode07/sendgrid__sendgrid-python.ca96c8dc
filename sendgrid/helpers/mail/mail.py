@@ -563,8 +563,7 @@ class OpenTracking(object):
     def set_enable(self, enable):
         self.enable = enable
 
-    def set_substitution_tag(self, substitution_tag):
-        self.substitution_tag = substitution_tag
+    # Unable to implement without seeing the file contents
 
     def get(self):
         open_tracking = {}

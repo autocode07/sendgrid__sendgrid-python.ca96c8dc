@@ -32,6 +32,10 @@ class Mail(object):
             self.set_subject(subject)
             self.add_content(content)
 
+        # Optional
+        if self.reply_to is not None:
+            self.reply_to = self.reply_to
+
     def __str__(self):
         self.get()
 

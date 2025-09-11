@@ -608,6 +608,9 @@ class SubscriptionTracking(object):
 
 
 class Ganalytics(object):
+
+    def set_utm_medium(self, utm_medium):
+        self.utm_medium = utm_medium
     def __init__(self,
                  enable=None,
                  utm_source=None,
@@ -622,23 +625,14 @@ class Ganalytics(object):
         self.utm_content = utm_content if utm_content != None else None
         self.utm_campaign = utm_campaign if utm_campaign != None else None
 
-    def set_enable(self, enable):
-        self.enable = enable
+    def set_utm_content(self, utm_content):
+        self.utm_content = utm_content
 
     def set_utm_source(self, utm_source):
         self.utm_source = utm_source
 
-    def set_utm_medium(self, utm_medium):
-        self.utm_medium = utm_medium
-
-    def set_utm_term(self, utm_term):
-        self.utm_term = utm_term
-
-    def set_utm_content(self, utm_content):
-        self.utm_content = utm_content
-
-    def set_utm_campaign(self, utm_campaign):
-        self.utm_campaign = utm_campaign
+    def set_enable(self, enable):
+        self.enable = enable
 
     def get(self):
         ganalytics = {}
@@ -655,6 +649,12 @@ class Ganalytics(object):
         if self.utm_campaign != None:
             ganalytics["utm_campaign"] = self.utm_campaign
         return ganalytics
+
+    def set_utm_campaign(self, utm_campaign):
+        self.utm_campaign = utm_campaign
+
+    def set_utm_term(self, utm_term):
+        self.utm_term = utm_term
 
 
 class TrackingSettings(object):

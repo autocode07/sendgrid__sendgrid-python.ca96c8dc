@@ -498,6 +498,9 @@ class SpamCheck(object):
 
 
 class MailSettings(object):
+
+    def set_sandbox_mode(self, sandbox_mode):
+        self.sandbox_mode = sandbox_mode
     def __init__(self):
         self.bcc_settings = None
         self.bypass_list_management = None
@@ -510,15 +513,6 @@ class MailSettings(object):
 
     def set_bypass_list_management(self, bypass_list_management):
         self.bypass_list_management = bypass_list_management
-
-    def set_footer_settings(self, footer_settings):
-        self.footer_settings = footer_settings
-
-    def set_sandbox_mode(self, sandbox_mode):
-        self.sandbox_mode = sandbox_mode
-
-    def set_spam_check(self, spam_check):
-        self.spam_check = spam_check
 
     def get(self):
         mail_settings = {}
@@ -533,6 +527,12 @@ class MailSettings(object):
         if self.spam_check != None:
             mail_settings["spam_check"] = self.spam_check.get()
         return mail_settings
+
+    def set_spam_check(self, spam_check):
+        self.spam_check = spam_check
+
+    def set_footer_settings(self, footer_settings):
+        self.footer_settings = footer_settings
 
 
 class ClickTracking(object):

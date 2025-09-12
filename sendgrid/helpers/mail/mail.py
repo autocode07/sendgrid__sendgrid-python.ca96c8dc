@@ -293,9 +293,8 @@ class Personalization(object):
         self.ccs.append(email.get())
 
     def add_bcc(self, email):
-        if self.bccs is None:
-            self.bccs = []
-        self.bccs.append(email.get())
+        """TODO: Implement this function"""
+        pass
 
     def set_subject(self, subject):
         self.subject = subject
@@ -478,7 +477,8 @@ class SpamCheck(object):
         self.post_to_url = post_to_url if post_to_url != None else None
 
     def set_enable(self, enable):
-        self.enable = enable
+        """TODO: Implement this function"""
+        pass
 
     def set_threshold(self, threshold):
         self.threshold = threshold
@@ -536,17 +536,22 @@ class MailSettings(object):
 
 
 class ClickTracking(object):
+
     def __init__(self, enable=None, enable_text=None):
-        self.enable = enable if enable else None
-        self.enable_text = enable_text if enable_text !=None else None
+        """TODO: Implement this function"""
+        self.enable = enable if enable != None else None
+        self.enable_text = enable_text if enable_text != None else None
 
     def set_enable(self, enable):
+        """TODO: Implement this function"""
         self.enable = enable
 
     def set_enable_text(self, enable_text):
+        """TODO: Implement this function"""
         self.enable_text = enable_text
 
     def get(self):
+        """TODO: Implement this function"""
         click_tracking = {}
         if self.enable != None:
             click_tracking["enable"] = self.enable

@@ -293,9 +293,8 @@ class Personalization(object):
         self.ccs.append(email.get())
 
     def add_bcc(self, email):
-        if self.bccs is None:
-            self.bccs = []
-        self.bccs.append(email.get())
+        """TODO: Implement this function"""
+        pass
 
     def set_subject(self, subject):
         self.subject = subject
@@ -536,17 +535,22 @@ class MailSettings(object):
 
 
 class ClickTracking(object):
+
     def __init__(self, enable=None, enable_text=None):
-        self.enable = enable if enable else None
-        self.enable_text = enable_text if enable_text !=None else None
+        """TODO: Implement this function"""
+        self.enable = enable if enable != None else None
+        self.enable_text = enable_text if enable_text != None else None
 
     def set_enable(self, enable):
+        """TODO: Implement this function"""
         self.enable = enable
 
     def set_enable_text(self, enable_text):
+        """TODO: Implement this function"""
         self.enable_text = enable_text
 
     def get(self):
+        """TODO: Implement this function"""
         click_tracking = {}
         if self.enable != None:
             click_tracking["enable"] = self.enable
@@ -563,8 +567,7 @@ class OpenTracking(object):
     def set_enable(self, enable):
         self.enable = enable
 
-    def set_substitution_tag(self, substitution_tag):
-        self.substitution_tag = substitution_tag
+    # Unable to implement without seeing the file contents
 
     def get(self):
         open_tracking = {}
